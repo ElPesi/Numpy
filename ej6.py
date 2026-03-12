@@ -10,5 +10,6 @@ B = np.array([
     [16,12]
 ])
 
-print(np.array(A) + np.array(B))
+print(A + B)
 print(np.dot(A,B))
+print(A @ B)
